@@ -3,7 +3,8 @@
 ## Student Details
 
 - **Name:** Swara Sandip Jadhav
-- **University:** Dr. Babasaheb Ambedkar Technological University, Lonere
+- **PRN NO.:**2503033111905019
+-  **University:** Dr. Babasaheb Ambedkar Technological University, Lonere
 - **Department:** Computer Science and Engineering
 - **Subject:** Foundation of Quantum Computing
 - **Assignment:** CA2
